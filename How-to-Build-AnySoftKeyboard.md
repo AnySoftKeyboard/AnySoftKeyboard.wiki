@@ -2,6 +2,8 @@
 Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html), and install the SDK, NDK, Eclipse and ADT for Eclipse!
 
 # Code Cloning
+## Cloning my repository
+_If you prefer to fork, then skip to the next section_
 You'll need to clone 3 repositories:
 * AnySoftKeyboard tools from here: https://github.com/AnySoftKeyboard/AnySoftKeyboardTools
 `git clone git://github.com/AnySoftKeyboard/AnySoftKeyboardTools.git`
@@ -11,6 +13,13 @@ You'll need to clone 3 repositories:
 `git clone git://github.com/AnySoftKeyboard/AnySoftKeyboard.git`
 
 Make sure they are stored under the same parent folder, e.g., _workspace/AnySoftKeyboard/_, _workspace/AnySoftKeyboard-API/_ and _workspace/AnySoftKeyboardTools/_.
+
+## Forking
+Forking allows you to work on your own copy of the code, and share back, if you wish.  
+Read more about forking [here](http://help.github.com/fork-a-repo/)  
+After forking, don't forget to add an _upstream_ remote for each of the repositories:  
+`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboard.git`
+`git fetch upstream`
 
 # Building
 ## Preparing for build
