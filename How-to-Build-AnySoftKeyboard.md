@@ -1,6 +1,5 @@
 # Development Environment
-Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html)
-Install the SDK, NDK, Eclipse and ADT for Eclipse!
+Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html), and install the SDK, NDK, Eclipse and ADT for Eclipse!
 
 # Code Cloning
 You'll need to clone 3 repositories:
