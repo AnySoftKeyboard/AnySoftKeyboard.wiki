@@ -18,7 +18,7 @@ Make sure they are stored under the same parent folder, e.g., _workspace/AnySoft
 Forking allows you to work on your own copy of the code, and share back, if you wish.  
 Read more about forking [here](http://help.github.com/fork-a-repo/)  
 After forking, don't forget to add an _upstream_ remote for each of the repositories:  
-`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboard.git`
+`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboard.git`  
 `git fetch upstream`
 
 # Building
