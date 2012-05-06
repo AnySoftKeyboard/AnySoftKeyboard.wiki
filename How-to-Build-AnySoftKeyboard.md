@@ -2,6 +2,7 @@
 Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html), and install the SDK, NDK, Eclipse and ADT for Eclipse!
 
 # Forking
+## At GitHub
 Forking allows you to work on your own copy of the code, and share back, if you wish (please do).  
 Read more about forking [here](http://help.github.com/fork-a-repo/)  
 
@@ -10,19 +11,14 @@ Fork these repositories:
 * AnySoftKeyboard API from here: https://github.com/AnySoftKeyboard/AnySoftKeyboard-API
 * AnySoftKeyboard main code from here: https://github.com/AnySoftKeyboard/AnySoftKeyboard
 
-Then clone your repositories:  
-`git clone git://github.com/[your git username]/AnySoftKeyboardTools.git`  
-`git clone git://github.com/[your git username]/AnySoftKeyboard-API.git`  
-`git clone git://github.com/[your git username]/AnySoftKeyboard.git`  
-
-Make sure they are stored under the same parent folder, e.g., _workspace/AnySoftKeyboard/_, _workspace/AnySoftKeyboard-API/_ and _workspace/AnySoftKeyboardTools/_.  
-
-After cloning, don't forget to add an _upstream_ remote for each of the repositories (in the repository folder):  
-`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboardTools.git`  
-`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboard-API.git`  
-`git remote add upstream git://github.com/AnySoftKeyboard/AnySoftKeyboard.git`  
-And don't forget to fetch from time to time, to keep your repository up-to-date:  
-`git fetch upstream`  
+## At your development machine
+Download the helper script from [here](https://raw.github.com/AnySoftKeyboard/AnySoftKeyboardTools/master/GitStuff/ready_ask.sh)  
+`wget https://raw.github.com/AnySoftKeyboard/AnySoftKeyboardTools/master/GitStuff/ready_ask.sh -O ready_ask.sh`  
+And save it to your workspace folder. Make it executable:  
+`chmod +x ready_ask.sh`  
+Run the script, and use your github username as the first parameter (for the example, lets say your username is thedude):  
+`./ready_ask.sh thedude`  
+The script will clone your forks, add the required origin and upstream git remotes, and create links to additional helper scripts (to push, pull and fetch for all your AnySoftKeyboard repositories).  
 
 # Building
 ## Preparing for build
