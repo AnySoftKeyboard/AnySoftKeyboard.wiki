@@ -14,6 +14,8 @@ Fork these repositories:
 ## At your development machine
 Download the helper script from [here](https://raw.github.com/AnySoftKeyboard/AnySoftKeyboardTools/master/GitStuff/ready_ask.sh)  
 `wget https://raw.github.com/AnySoftKeyboard/AnySoftKeyboardTools/master/GitStuff/ready_ask.sh -O ready_ask.sh`  
+or (if wget does not work for you)
+`curl -s -O https://raw.github.com/AnySoftKeyboard/AnySoftKeyboardTools/master/GitStuff/ready_ask.sh`
 And save it to your workspace folder. Make it executable:  
 `chmod +x ready_ask.sh`  
 Run the script, and use your github username as the first parameter (for the example, lets say your username is thedude):  
