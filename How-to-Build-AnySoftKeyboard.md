@@ -29,10 +29,14 @@ Open _Android Studio_, and open *build.gradle* file using _File->Open_ menu comm
 
 # Build a _RELEASE_ APK
 We do not expose our _RELEASE_ signature and keystore, so you will have to use your own.
-To do so, create a _keystore_ file, and a _local.signing.properties_ file on the root of the project.
+To do so, create a _keystore_ file:
+```
+keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
+```
+And _local.signing.properties_ file on the root of the project.
 In _local.signing.properties_ enter the details of the keystore, something like this:
 ```
-STORE_FILE = [your newly created keystore filename]
+STORE_FILE = [your newly created keystore filename, e.g., _my-release-key.keystore_]
 STORE_PASSWORD = [the main password you used for creating this keystore]
 KEY_ALIAS = [the APK key alias you have defined]
 KEY_PASSWORD = [the key password you have defined]
