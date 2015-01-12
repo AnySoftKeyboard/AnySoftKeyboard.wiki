@@ -1,5 +1,5 @@
 # Development Environment
-Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html), and install the SDK, NDK, Android Studio and Gradle 1.10.
+Follow the installation process as described by Google [here](http://developer.android.com/sdk/installing.html), and install the SDK, NDK, Android Studio and Gradle.
 
 # Forking
 ## At GitHub
@@ -22,9 +22,26 @@ or, if you want just the _DEBUG_ build
 
 ## Install APK on device
 AnySoftKeyboard runs on any Android device with OS version 2.1 or higher.  
-`gradle installRelease` (release)  
-or  
 `gradle installDebug` (debug)  
 
 # Importing into _Android Studio_
 Open _Android Studio_, and open *build.gradle* file using _File->Open_ menu command.
+
+# Build a _RELEASE_ APK
+We do not expose our _RELEASE_ signature and keystore, so you will have to use your own.
+To do so, create a _keystore_ file, and a _local.signing.properties_ file on the root of the project.
+In _local.signing.properties_ enter the details of the keystore, something like this:
+```
+STORE_FILE = [your newly created keystore filename]
+STORE_PASSWORD = [the main password you used for creating this keystore]
+KEY_ALIAS = [the APK key alias you have defined]
+KEY_PASSWORD = [the key password you have defined]
+```
+
+call `gradle installRelease` to build and install the _RELEASE_ APK.
+
+## Support EMail Value
+You can setup a email address which will be emailed in case your build crashes. Create _local.extra.properties_ on the project root folder, and set the support email:
+```
+CRASH_REPORT_EMAIL = [your support email address, e.g., support@mycompany.com]
+```
