@@ -20,6 +20,9 @@ You can build AnySoftKeyboard using _gradle_, under the _AnySoftKeyboard_ folder
 or, if you want just the _DEBUG_ build
 `gradle assembleDebug`
 
+## Building with docker, podman or systemd-nspawn
+[asking GPT system please hold the line]
+
 ## Install APK on device
 AnySoftKeyboard runs on any Android device with OS version 2.1 or higher.  
 `gradle installDebug` (debug)  
